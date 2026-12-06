@@ -1,17 +1,17 @@
 <!doctype html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>KCZ Editör — Bilgisayarın için profesyonel video editörü</title><meta name="description" content="KCZ Editör: çok katmanlı zaman çizelgesi, yapay zekâ ile altyazı ve arka plan silme, renk düzeltme ve ses temizleme içeren Windows video editörü.">
+<title>KCZ Editör — Bilgisayarın için profesyonel video editörü</title><meta name="description" content="KCZ Editör: çok katmanlı zaman çizelgesi, yapay zekâ ile altyazı ve arka plan silme, renk düzeltme ve ses temizleme içeren Windows ve Linux video editörü.">
 <link rel="stylesheet" href="style.css"></head><body>
 <header><div class="wrap"><a class="logo" href="index.html"><i>🎬</i><b>KCZ</b><span>Editör</span></a>
 <nav><a href="index.html">Ana sayfa</a><a href="gizlilik.html">Gizlilik</a><a href="kosullar.html">Kullanım koşulları</a></nav></div></header>
 
 <section class="hero"><div class="wrap">
-<span class="badge">Kapalı Beta 0.0.1</span>
+<span class="badge">Kapalı Beta 0.0.3</span>
 <h1>Videolarını<br>profesyonelce kurgula.</h1>
-<p class="lead">KCZ Editör, Windows için geliştirilmiş bir video düzenleme programıdır. Videoların, fotoğrafların ve seslerin kendi bilgisayarında işlenir — hiçbir dosyan buluta yüklenmez.</p>
+<p class="lead">KCZ Editör, Windows ve Linux için geliştirilmiş bir video düzenleme programıdır. Videoların, fotoğrafların ve seslerin kendi bilgisayarında işlenir — hiçbir dosyan buluta yüklenmez.</p>
 <div class="btns"><a class="btn primary" href="https://github.com/trkcz01/kcz-editor/releases/download/v0.0.2/KCZ_Launcher_Kurulum.exe">⬇ KCZ Launcher'ı indir</a>
-<a class="btn ghost" href="#kurulum">Nasıl kurulur?</a></div>
-<p class="small">Ücretsiz · Windows 10 / 11 (64 bit) · KCZ Editör, launcher üzerinden kurulur ve güncellenir</p>
+<a class="btn ghost" href="#linux">🐧 Linux için indir</a></div>
+<p class="small">Ücretsiz · Windows 10 / 11 (64 bit) ve 64 bit Linux · Windows'ta KCZ Editör, launcher üzerinden kurulur ve güncellenir</p>
 </div></section>
 <section class="wrap"><div class="grid">
 <div class="card"><div class="ico">🎞️</div><h3>Çok katmanlı zaman çizelgesi</h3><p>Video, alt video, katman, yazı ve müzik şeritleri; kare kare kesme, bölme, bıçak aracı ve yapışma.</p></div>
@@ -22,7 +22,7 @@
 <div class="card"><div class="ico">💾</div><h3>Otomatik kayıt</h3><p>Program kapanırsa kaldığın yerden devam edersin. Dışa aktarma kalite ve boyut ayarlı.</p></div>
 </div></section>
 <section class="wrap" id="kurulum"><div class="card steps">
-<h2>Nasıl kurulur?</h2>
+<h2>Windows'a kurulum</h2>
 <ol>
 <li><b>KCZ Launcher'ı indir</b> düğmesine bas; <code>KCZ_Launcher_Kurulum.exe</code> inecek.</li>
 <li>İndirilen dosyaya çift tıkla. Windows <i>"Bilgisayarınız korundu"</i> derse <b>Ek bilgi → Yine de çalıştır</b>'a bas (yeni programlarda normaldir).</li>
@@ -30,6 +30,19 @@
 <li>Launcher'da üye ol ya da Google ile giriş yap, <b>KCZ Editör</b> kartındaki <b>Kur</b> düğmesine bas. Bitince <b>Aç</b>.</li>
 </ol>
 <p class="small">Yeni sürüm çıktığında launcher'daki düğme <b>Güncelle</b> olur; bir tıkla güncellenir.</p>
+</div></section>
+<section class="wrap" id="linux"><div class="card steps">
+<h2>Linux'a kurulum</h2>
+<p>Dağıtımına uygun dosyayı indir (64 bit; Ubuntu 22.04 ve sonrası, Debian 12, Fedora gibi güncel dağıtımlar):</p>
+<div class="btns"><a class="btn primary" href="https://github.com/trkcz01/kcz-editor/releases/download/v0.0.3/KCZ-Editor_0.0.3_amd64.deb">Ubuntu / Debian / Mint (.deb)</a>
+<a class="btn primary" href="https://github.com/trkcz01/kcz-editor/releases/download/v0.0.3/KCZ-Editor_0.0.3_x86_64.rpm">Fedora / openSUSE (.rpm)</a>
+<a class="btn ghost" href="https://github.com/trkcz01/kcz-editor/releases/download/v0.0.3/KCZ-Editor_0.0.3_amd64.AppImage">Her dağıtım (.AppImage)</a></div>
+<ol>
+<li><b>.deb:</b> İndirilen dosyaya çift tıkla ve <b>Kur</b>'a bas. Ya da terminalde: <code>sudo apt install ./KCZ-Editor_0.0.3_amd64.deb</code></li>
+<li><b>.rpm:</b> Terminalde: <code>sudo dnf install ./KCZ-Editor_0.0.3_x86_64.rpm</code></li>
+<li><b>.AppImage:</b> Kurulum gerekmez. Dosyaya sağ tıkla → Özellikler → <i>Programı çalıştırmaya izin ver</i>, sonra çift tıkla. Ya da terminalde: <code>chmod +x KCZ-Editor_0.0.3_amd64.AppImage && ./KCZ-Editor_0.0.3_amd64.AppImage</code></li>
+</ol>
+<p class="small">.deb ve .rpm ile kurunca program menüsünde <b>KCZ Editör</b> olarak çıkar. Yeni sürüm çıkınca program kendini günceller (.deb/.rpm'de şifren sorulur).</p>
 </div></section>
 
 <footer><div class="wrap"><span>© 2026 Kadir Çağrı Zeybek. Tüm hakları saklıdır.</span>
