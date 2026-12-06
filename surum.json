@@ -1,35 +1,25 @@
 {
-    "version":  "0.0.3",
-    "date":  "06.12.2026",
-    "zip":  "https://github.com/trkcz01/kcz-editor/releases/download/v0.0.3/KCZ_Editor.zip",
-    "url":  "https://github.com/trkcz01/kcz-editor/releases/download/v0.0.2/KCZ_Launcher_Kurulum.exe",
-    "notes":  [
-                  "Proje gönder: projeyi dışa aktarmadan bir koda çevir; kodu alan kişi KÇZ Launcher\u0027daki Proje kodu kutusuna ya da Proje → Kodla aç\u0027a yazar, proje onun bilgisayarında açılır ve dışa aktarmayı o yapar",
-                  "Linux sürümü: AppImage, deb ve rpm",
-                  "Efekt şeridi: flaş, titreme, zoom, glitch gibi efektler ayrı kutu; istediğin yere sürükle, kenarından uzat",
-                  "Foto/video katmanı: önizlemede köşeden büyüt, döndür, kenarlara yapışarak hizala",
-                  "Yeni timeline: boş satır yok, katmanı satırdan satıra sürükle; katman ayarları sağ panelde",
-                  "Ana video: önizlemede tutup kaydır, köşeden büyüt, döndür; Akıllı doldur siyah şeritleri kesip ekranı doldurur",
-                  "Klipleri serbest taşıma, kutu ile seçme, Hepsini böl (Shift+S), Ctrl+ok ile kare kare kaydırma",
-                  "Yazı: IP rozeti stilleri, Süzülerek ve Parıltı, yağmur/kar gibi çoğalan animasyonlar",
-                  "Ses efektleri panelinde kendi klasörün",
-                  "Hareketli yazılı videolarda dışa aktarma çok daha hızlı",
-                  "Arka plan silme aracının indirilememe hatası düzeltildi",
-                  "Müziği kısma (ducking) ayarı proje yeniden açılınca kayboluyordu, düzeltildi"
-              ],
-    "mandatory":  true,
-    "launcher":  {
-                     "version":  "0.0.2",
-                     "url":  "https://github.com/trkcz01/kcz-editor/releases/download/v0.0.2/KCZ_Launcher_Kurulum.exe"
-                 },
-    "zipMB":  135,
-    "aktarim":  "https://oxesnetwork.com/aktarim",
-    "linux":  {
-                  "version":  "0.0.3",
-                  "date":  "06.12.2026",
-                  "appimage":  "https://github.com/trkcz01/kcz-editor/releases/download/v0.0.3/KCZ-Editor_0.0.3_amd64.AppImage",
-                  "deb":  "https://github.com/trkcz01/kcz-editor/releases/download/v0.0.3/KCZ-Editor_0.0.3_amd64.deb",
-                  "rpm":  "https://github.com/trkcz01/kcz-editor/releases/download/v0.0.3/KCZ-Editor_0.0.3_x86_64.rpm",
-                  "sizeMB":  145
-              }
+  "version": "0.0.4",
+  "date": "06.12.2026",
+  "zip": "https://github.com/trkcz01/kcz-editor/releases/download/v0.0.4/KCZ_Editor.zip",
+  "url": "https://github.com/trkcz01/kcz-editor/releases/download/v0.0.2/KCZ_Launcher_Kurulum.exe",
+  "notes": [
+    "Çizgi geçişi: ekrandan bir çizgi geçer, sonraki sahne hemen arkasından gelir (Geçiş → Çizgi sekmesi)",
+    "Çizginin yönü ve açısı, şekli (düz, dalgalı, zikzak), kalınlığı, parlaması ve rengi ayarlanır; hazır Dikey, Yatay, Çapraz, Dalgalı ve Zikzak seçenekleri var"
+  ],
+  "mandatory": true,
+  "launcher": {
+    "version": "0.0.2",
+    "url": "https://github.com/trkcz01/kcz-editor/releases/download/v0.0.2/KCZ_Launcher_Kurulum.exe"
+  },
+  "zipMB": 135,
+  "aktarim": "https://oxesnetwork.com/aktarim",
+  "linux": {
+    "version": "0.0.4",
+    "date": "06.12.2026",
+    "appimage": "https://github.com/trkcz01/kcz-editor/releases/download/v0.0.4/KCZ-Editor_0.0.4_amd64.AppImage",
+    "deb": "https://github.com/trkcz01/kcz-editor/releases/download/v0.0.4/KCZ-Editor_0.0.4_amd64.deb",
+    "rpm": "https://github.com/trkcz01/kcz-editor/releases/download/v0.0.4/KCZ-Editor_0.0.4_x86_64.rpm",
+    "sizeMB": 145
+  }
 }
